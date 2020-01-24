@@ -1,2 +1,2 @@
-![Amazon bead box](https://images-na.ssl-images-amazon.com/images/I/71brEB5rSwL._AC_SL1000_.jpg)
-Welcome to the MiYa24.github.io wiki!
+![image](https://user-images.githubusercontent.com/59581909/73103614-796d3880-3ec2-11ea-877f-ed8454b52310.png)
+
